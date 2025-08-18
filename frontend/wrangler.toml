@@ -1,0 +1,8 @@
+name = "ideal-doodle"
+pages_build_output_dir = "dist"
+
+# Environment variables
+[vars]
+NODE_ENV = "production"
+
+# Routes for SPA (handled by Cloudflare Pages automatically)
